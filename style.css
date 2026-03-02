@@ -1,0 +1,40 @@
+.body{
+    background-color: black;
+}
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Menu Bar */
+        nav {
+            background: #222;
+            padding: 15px 0;
+        }
+
+        /* Menu List */
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        /* Menu Links */
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            padding: 8px 15px;
+            transition: 0.3s;
+            border-radius: 5px;
+        }
+
+        /* Hover Effect */
+        nav ul li a:hover {
+            background: #00bcd4;
+            color: #000;
+        }
+    
